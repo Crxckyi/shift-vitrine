@@ -79,3 +79,11 @@ Dans Brevo, les adresses de redirection du formulaire sont `https://shift-permis
 ## Mettre à jour le style ou le script
 
 Le navigateur et Cloudflare gardent `style.css` et `motion.js` jusqu'à 4 h. À chaque modification de l'un d'eux, change le numéro `?v=AAAAMMJJ` dans les liens des pages HTML (tous les fichiers `*.html`), sinon les visiteurs gardent l'ancienne version.
+
+## Aperçu du lien (partage)
+
+Quand on colle `shift-permis.com` dans une conversation, l'application lit les balises
+`og:*` de `index.html` et affiche `partage.png` (1200 × 630). Pour changer l'image ou le texte :
+modifier le fichier, puis changer le `?v=` de `og:image`. Les applications gardent l'ancien aperçu
+en cache ; on force la mise à jour avec l'outil de Facebook (Sharing Debugger) ou LinkedIn
+(Post Inspector).
