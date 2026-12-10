@@ -188,7 +188,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 @keyframes defiler{to{transform:translateX(-50%)}}
 .sceau{position:absolute; right:clamp(16px,6vw,96px); top:6px; width:clamp(104px,13vw,168px); height:auto; z-index:2; animation:tourner 18s linear infinite}
 .sceau circle{fill:var(--blanc); stroke:var(--champ); stroke-width:3}
-.sceau text{font-weight:800; font-size:15.5px; letter-spacing:.12em; fill:var(--champ)}
+.sceau text{font-weight:800; font-size:21px; letter-spacing:.12em; fill:var(--champ)}
 .sceau-fleche{stroke:var(--champ); stroke-width:7; stroke-linecap:round; stroke-linejoin:round; fill:none; transform-origin:100px 100px; animation:tourner 18s linear infinite reverse}
 @keyframes tourner{to{transform:rotate(360deg)}}
 
